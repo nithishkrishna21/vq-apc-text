@@ -1,0 +1,30 @@
+# Model weights — too large for git (see README for what belongs here)
+weights/*.pth
+archive/old_checkpoints/*.pth
+
+# Large archived material (kept locally, not committed)
+archive/
+
+# Source papers — copyrighted, kept locally, not redistributed
+references/papers/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets / caches (downloaded at runtime)
+data/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
